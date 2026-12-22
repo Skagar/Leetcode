@@ -11,78 +11,53 @@
 class Solution {
 public:
     ListNode* addTwoNumbers(ListNode* l1, ListNode* l2) {
-        ListNode* head = NULL;
-        ListNode* tail = NULL;
         int sum = 0;
-        int carry = -1;
-        while (l1 != NULL && l2 != NULL) {
-            if (carry == -1)
-                sum = l1->val + l2->val;
-            else {
-                sum = l1->val + l2->val + carry;
-                carry = -1;
-            }
-            if (sum > 9) {
-                carry = sum / 10;
-                sum = sum % 10;
-            }
+        int carry = 0;
+        ListNode* head = NULL;
+        ListNode* prev = NULL;
+        ListNode* t1 = l1;
+        ListNode* t2 = l2;
+        while (t1 != NULL && t2 != NULL) {
+            int val1 = t1->val;
+            int val2 = t2->val;
+            sum = val1 + val2 + carry;
+            carry = sum / 10;
+            sum = sum % 10;
             if (head == NULL) {
                 head = new ListNode(sum);
-                tail = head;
-                sum = 0;
-            }
-
-            else if (head != NULL) {
-                ListNode* temp = new ListNode(sum);
-                tail->next = temp;
-                tail = tail->next;
-                sum = 0;
-            }
-            l1 = l1->next;
-            l2 = l2->next;
-        }
-        while (l1 != NULL) {
-            if (carry == -1) {
-                tail->next = l1;
-                tail = tail->next;
-                l1 = l1->next;
+                prev = head;
             } else {
-                sum = l1->val + carry;
-                carry=-1;
-                if (sum > 9) {
-                    carry = sum / 10;
-                    sum = sum % 10;
-                }
                 ListNode* temp = new ListNode(sum);
-                tail->next = temp;
-                tail = tail->next;
-                l1 = l1->next;
-                sum = 0;
+                prev->next = temp;
+                prev = temp;
             }
+            t1 = t1->next;
+            t2 = t2->next;
         }
-        while (l2 != NULL) {
-            if (carry == -1) {
-                tail->next = l2;
-                tail = tail->next;
-                l2 = l2->next;
-            } else {
-                sum = l2->val + carry;
-                carry=-1;
-                if (sum > 9) {
-                    carry = sum / 10;
-                    sum = sum % 10;
-                }
-                ListNode* temp = new ListNode(sum);
-                tail->next = temp;
-                tail = tail->next;
-                l2 = l2->next;
-                sum = 0;
-            }
+        while (t1 != NULL) {
+            int val1 = t1->val;
+            sum = val1 + carry;
+            carry = sum / 10;
+            sum = sum % 10;
+            ListNode* temp = new ListNode(sum);
+            prev->next = temp;
+            prev = temp;
+            t1 = t1->next;
         }
-        if (carry != -1 && sum == 0) {
+        while (t2 != NULL) {
+            int val2 = t2->val;
+            sum = val2 + carry;
+            carry = sum / 10;
+            sum = sum % 10;
+            ListNode* temp = new ListNode(sum);
+            prev->next = temp;
+            prev = temp;
+            t2 = t2->next;
+        }
+        if (carry != 0) {
             ListNode* temp = new ListNode(carry);
-            tail->next = temp;
-            tail = tail->next;
+            prev->next = temp;
+            prev = temp;
         }
         return head;
     }
