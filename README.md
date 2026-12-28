@@ -193,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Skagar/Leetcode/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/Skagar/Leetcode/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2348-number-of-zero-filled-subarrays](https://github.com/Skagar/Leetcode/tree/master/2348-number-of-zero-filled-subarrays) |
+| [2381-shifting-letters-ii](https://github.com/Skagar/Leetcode/tree/master/2381-shifting-letters-ii) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/Skagar/Leetcode/tree/master/2389-longest-subsequence-with-limited-sum) |
 | [2446-determine-if-two-events-have-conflict](https://github.com/Skagar/Leetcode/tree/master/2446-determine-if-two-events-have-conflict) |
 | [2448-minimum-cost-to-make-array-equal](https://github.com/Skagar/Leetcode/tree/master/2448-minimum-cost-to-make-array-equal) |
@@ -543,6 +544,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Skagar/Leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Skagar/Leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2262-total-appeal-of-a-string](https://github.com/Skagar/Leetcode/tree/master/2262-total-appeal-of-a-string) |
+| [2381-shifting-letters-ii](https://github.com/Skagar/Leetcode/tree/master/2381-shifting-letters-ii) |
 | [2446-determine-if-two-events-have-conflict](https://github.com/Skagar/Leetcode/tree/master/2446-determine-if-two-events-have-conflict) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Skagar/Leetcode/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/Skagar/Leetcode/tree/master/2483-minimum-penalty-for-a-shop) |
@@ -1431,6 +1433,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Skagar/Leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1872-stone-game-viii](https://github.com/Skagar/Leetcode/tree/master/1872-stone-game-viii) |
 | [2256-minimum-average-difference](https://github.com/Skagar/Leetcode/tree/master/2256-minimum-average-difference) |
+| [2381-shifting-letters-ii](https://github.com/Skagar/Leetcode/tree/master/2381-shifting-letters-ii) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/Skagar/Leetcode/tree/master/2389-longest-subsequence-with-limited-sum) |
 | [2448-minimum-cost-to-make-array-equal](https://github.com/Skagar/Leetcode/tree/master/2448-minimum-cost-to-make-array-equal) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/Skagar/Leetcode/tree/master/2483-minimum-penalty-for-a-shop) |
